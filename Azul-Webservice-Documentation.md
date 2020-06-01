@@ -173,3 +173,5 @@ Los tipos de requerimientos que puedes hacer en Azul Webservices son:
 * **3DS Challenge**
 
 Consulta esta [documentacion](https://documenter.getpostman.com/view/4535087/SWEB3c39?version=latest) para conocer cada uno.
+
+Credits to: https://github.com/mrjeanp for this wiki and postman documentation.
